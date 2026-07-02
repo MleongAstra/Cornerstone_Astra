@@ -1,2 +1,3 @@
 @echo off
-python "C:\Users\ainsights\Documents\GitHub\Cornerstone_Astra\opco_learning_obj_perf.py"
+set "REPO_ROOT=%~dp0.."
+python "%REPO_ROOT%\scripts\run_with_akv.py" "opco_learning_obj_perf.py"
