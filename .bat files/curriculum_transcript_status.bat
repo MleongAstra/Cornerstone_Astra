@@ -1,2 +1,3 @@
 @echo off
-python "C:\Users\ainsights\Documents\GitHub\Cornerstone_Astra\curriculum_transcript_status.py"
+set "REPO_ROOT=%~dp0.."
+python "%REPO_ROOT%\scripts\run_with_akv.py" "curriculum_transcript_status.py"

@@ -1,2 +1,3 @@
 @echo off
-python "C:\Users\ainsights\Documents\GitHub\Cornerstone_Astra\active_records.py"
+set "REPO_ROOT=%~dp0.."
+python "%REPO_ROOT%\scripts\run_with_akv.py" "active_records.py"
